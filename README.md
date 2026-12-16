@@ -56,6 +56,7 @@ const formatted = await prompt.format({
 
 | Skill | What it does |
 |---|---|
+| `glass-style` | Draws covers, card art and icons in a frosted-glass icon style — a dark shape behind, glass in front with the dark blurred through it, a fading white rim, no outlines — from one image or idea, with an exact recipe, a study of the source icons and a generator script |
 | `super-ui` | Placeholder — not written yet |
 
 Every skill follows the same authoring principles: lead with the spine, prioritize findings, prefer concrete output formats, name what to avoid. Larger skills also bundle a `references/` directory of deeper material the body points to.
